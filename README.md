@@ -16,74 +16,57 @@
 </div>
 
 ---
+## 💫 About Me
 
-## 👩‍💻 About Me
-
-I'm a Full-Stack Developer passionate about building **scalable, production-ready web applications, REST APIs, and intelligent software solutions**. I enjoy turning ideas into clean, maintainable products and continuously exploring new technologies through hands-on projects and research.
-
-- 🔭 Building with **React, Next.js, Node.js, PHP, Python & Flask**
-- 🌱 Exploring **AI/LLM integrations, LangChain, automation, and backend architecture**
-- 🧪 I genuinely **love researching, experimenting, reading technical documentation, and learning how things work under the hood**
-- 💡 Interested in **software engineering, system design, API development, databases, payments, and developer tools**
-- 💬 Ask me about **JavaScript, React, Next.js, Node.js, PHP, Python, REST APIs, MySQL, MongoDB, or web application development**
-- 🤝 Open to **collaboration, open-source contributions, interesting technical problems, and learning opportunities**
+- 🔭 **Currently working on:** Full-stack web applications and AI-powered workflows
+- 🛠️ **Building with:** Python, FastAPI, Flask, React, Next.js, Node.js & MySQL
+- 🤖 **Currently learning:** Generative AI, LLMs, LangChain, RAG & AI Agents
+- 💬 **Ask me about:** Python, FastAPI, React, Full-Stack Development & REST APIs
+- ⚡ **Fun fact:** I love turning complex ideas into clean, scalable interfaces and automated tools
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+### Backend & Database
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Currently Exploring**
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+### Currently Exploring (AI & ML)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-5A67D8?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6B46C1?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-4B0082?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-008080?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge)
 
-Exploring **Generative AI, Large Language Models (LLMs), Ollama and local AI models, RAG systems, AI agents, LangChain, prompt engineering, model integration, and AI-powered applications**.
-
-I enjoy experimenting with **open-source and locally running AI models**, researching how different models work, building prototypes, and integrating AI capabilities into real-world web applications.
-
-**DevOps, Payments & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
-
-**Tools**
-
-![Git](ht**Tools**
-
+### DevOps, Payments & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
 ## 🎯 Professional Focus
 
-**Full-Stack Development · Software Engineering · Web Application Development · REST API Development · Backend Development · Frontend Development · React · Next.js · Node.js · Express.js · Python · Flask · PHP · Laravel · JavaScript · MySQL · MongoDB · SQLite · Docker · Razorpay Payment Integration · API Integration · Database Design · Authentication · Performance Optimization · AI/LLM Integration · LangChain · Prompt Engineering · Automation · Git · GitHub**
+- **AI/LLM Integration:** Building intelligent features using LangChain, RAG pipelines, and local/cloud LLMs
+- **Backend Engineering:** Designing fast, reliable REST APIs with **Python**, **FastAPI**, and **Node.js**
+- **Full-Stack Development:** Crafting responsive, modern web applications with **React**, **Next.js**, and **MySQL**
 
 ### 🔎 What I Love Building & Researching
 
