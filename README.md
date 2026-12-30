@@ -142,9 +142,6 @@ Then go to **Settings → Actions → General → Workflow permissions** and set
 
 ---
 
-## 🏅 Achievements
-[![trophy](https://github-profile-trophy.vercel.app/?username=ItsAnjaliSharma&theme=dracula&no-frame=true&column=4)](https://github.com/ryo-ma/github-profile-trophy)
----
 
 ## 🤝 Connect
 
