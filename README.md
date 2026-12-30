@@ -1,7 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Anjali%20Sharma&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20JavaScript%20%7C%20AI%20Explorer&descAlignY=62&descSize=17&animation=fadeIn" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Anjali%20Sharma&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20in%20Progress%20%7C%20Full-Stack%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20React&descAlignY=62&descSize=16&animation=fadeIn" />
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=React+%7C+Next.js+%7C+Node.js+%7C+Python+%7C+Flask+%7C+MySQL;Building+Scalable+Web+Applications+%F0%9F%9A%80;Exploring+LangChain+%26+LLM+Integrations+%F0%9F%A4%96;Open+to+Collaborate+%26+Build+Together+%F0%9F%A4%9D" alt="Typing SVG" />
 </a>
